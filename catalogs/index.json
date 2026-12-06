@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "generator_version": "0.1.5",
-  "generated_at": "2026-12-06T07:51:03.621543+00:00",
+  "generated_at": "2026-12-06T18:00:04.608801+00:00",
   "source": "https://www.readme.club/wallpapers",
   "partial": false,
   "page_size": 16,
   "random_seed": "2026-12-06",
   "inventory": {
-    "reported_total": 7032,
+    "reported_total": 7036,
     "reported_pages": 220,
     "fetched_pages": 220,
-    "fetched_unique": 6911
+    "fetched_unique": 6912
   },
-  "unique_records_after_device_crawls": 6940,
-  "public_candidates": 6922,
+  "unique_records_after_device_crawls": 6941,
+  "public_candidates": 6923,
   "excluded_sensitive": 18,
   "device_memberships": {
     "devices/x3": {
@@ -47,24 +47,24 @@
     "devices/picco": {
       "filters": {
         "boox-picco": {
-          "reported_total": 5857,
+          "reported_total": 5861,
           "reported_pages": 184,
           "fetched_pages": 184,
-          "fetched_unique": 5797
+          "fetched_unique": 5802
         }
       },
-      "unique": 5787
+      "unique": 5792
     },
     "devices/sticky": {
       "filters": {
         "seeedstudio-sticky": {
-          "reported_total": 5857,
+          "reported_total": 5861,
           "reported_pages": 184,
           "fetched_pages": 184,
-          "fetched_unique": 5797
+          "fetched_unique": 5802
         }
       },
-      "unique": 5787
+      "unique": 5792
     },
     "devices/paper-pro-move": {
       "filters": {
@@ -82,14 +82,14 @@
     {
       "key": "latest",
       "title": "Latest",
-      "items": 6922,
+      "items": 6923,
       "pages": 433,
       "url": "https://raw.githubusercontent.com/jadehawk/wallpapers.crosspoint-plugin/main/catalogs/latest/{page}.json"
     },
     {
       "key": "popular",
       "title": "Popular",
-      "items": 6922,
+      "items": 6923,
       "pages": 433,
       "url": "https://raw.githubusercontent.com/jadehawk/wallpapers.crosspoint-plugin/main/catalogs/popular/{page}.json"
     },
@@ -110,14 +110,14 @@
     {
       "key": "devices/picco",
       "title": "Picco",
-      "items": 5787,
+      "items": 5792,
       "pages": 362,
       "url": "https://raw.githubusercontent.com/jadehawk/wallpapers.crosspoint-plugin/main/catalogs/devices/picco/{page}.json"
     },
     {
       "key": "devices/sticky",
       "title": "Seeed reTerminal Sticky",
-      "items": 5787,
+      "items": 5792,
       "pages": 362,
       "url": "https://raw.githubusercontent.com/jadehawk/wallpapers.crosspoint-plugin/main/catalogs/devices/sticky/{page}.json"
     },
@@ -131,14 +131,14 @@
     {
       "key": "categories/custom",
       "title": "Category · Custom",
-      "items": 3727,
+      "items": 3728,
       "pages": 233,
       "url": "https://raw.githubusercontent.com/jadehawk/wallpapers.crosspoint-plugin/main/catalogs/categories/custom/{page}.json"
     },
     {
       "key": "categories/dark",
       "title": "Category · Dark",
-      "items": 390,
+      "items": 392,
       "pages": 25,
       "url": "https://raw.githubusercontent.com/jadehawk/wallpapers.crosspoint-plugin/main/catalogs/categories/dark/{page}.json"
     },
@@ -159,7 +159,7 @@
     {
       "key": "categories/other",
       "title": "Category · Other",
-      "items": 406,
+      "items": 404,
       "pages": 26,
       "url": "https://raw.githubusercontent.com/jadehawk/wallpapers.crosspoint-plugin/main/catalogs/categories/other/{page}.json"
     },
