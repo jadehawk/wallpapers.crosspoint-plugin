@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "generator_version": "0.1.5",
-  "generated_at": "2026-12-28T22:41:48.134720+00:00",
+  "generated_at": "2026-12-29T07:23:57.295456+00:00",
   "source": "https://www.readme.club/wallpapers",
   "partial": false,
   "page_size": 16,
-  "random_seed": "2026-12-28",
+  "random_seed": "2026-12-29",
   "inventory": {
-    "reported_total": 7233,
+    "reported_total": 7235,
     "reported_pages": 227,
     "fetched_pages": 227,
-    "fetched_unique": 7098
+    "fetched_unique": 7101
   },
-  "unique_records_after_device_crawls": 7128,
-  "public_candidates": 7110,
+  "unique_records_after_device_crawls": 7131,
+  "public_candidates": 7113,
   "excluded_sensitive": 18,
   "device_memberships": {
     "devices/x3": {
@@ -47,7 +47,7 @@
     "devices/picco": {
       "filters": {
         "boox-picco": {
-          "reported_total": 6022,
+          "reported_total": 6024,
           "reported_pages": 189,
           "fetched_pages": 189,
           "fetched_unique": 5954
@@ -58,7 +58,7 @@
     "devices/sticky": {
       "filters": {
         "seeedstudio-sticky": {
-          "reported_total": 6022,
+          "reported_total": 6024,
           "reported_pages": 189,
           "fetched_pages": 189,
           "fetched_unique": 5954
@@ -82,14 +82,14 @@
     {
       "key": "latest",
       "title": "Latest",
-      "items": 7110,
+      "items": 7113,
       "pages": 445,
       "url": "https://raw.githubusercontent.com/jadehawk/wallpapers.crosspoint-plugin/main/catalogs/latest/{page}.json"
     },
     {
       "key": "popular",
       "title": "Popular",
-      "items": 7110,
+      "items": 7113,
       "pages": 445,
       "url": "https://raw.githubusercontent.com/jadehawk/wallpapers.crosspoint-plugin/main/catalogs/popular/{page}.json"
     },
@@ -131,14 +131,14 @@
     {
       "key": "categories/custom",
       "title": "Category · Custom",
-      "items": 3735,
+      "items": 3736,
       "pages": 234,
       "url": "https://raw.githubusercontent.com/jadehawk/wallpapers.crosspoint-plugin/main/catalogs/categories/custom/{page}.json"
     },
     {
       "key": "categories/dark",
       "title": "Category · Dark",
-      "items": 402,
+      "items": 403,
       "pages": 26,
       "url": "https://raw.githubusercontent.com/jadehawk/wallpapers.crosspoint-plugin/main/catalogs/categories/dark/{page}.json"
     },
@@ -159,7 +159,7 @@
     {
       "key": "categories/other",
       "title": "Category · Other",
-      "items": 416,
+      "items": 415,
       "pages": 26,
       "url": "https://raw.githubusercontent.com/jadehawk/wallpapers.crosspoint-plugin/main/catalogs/categories/other/{page}.json"
     },
